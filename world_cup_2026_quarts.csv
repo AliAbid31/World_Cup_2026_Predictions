@@ -1,0 +1,5 @@
+round,team_A,team_B,fifa_rank_A,fifa_rank_B,form_A,form_B,goals_for_A,goals_for_B,goals_against_A,goals_against_B,market_value_A,market_value_B,home_advantage_A,home_advantage_B,h2h_balance_A,first_participation_A,first_participation_B,continent_level_A,continent_level_B,continental_status_A,continental_status_B,last_wc_gap_A,last_wc_gap_B,has_won_wc_A,has_won_wc_B,points_groupe_A,points_groupe_B,difficulte_groupe_A,difficulte_groupe_B
+1,France,Maroc,1,8,4,4,32,24,8,12,1250,380,0.0,0.0,0,0,0,5,3,1,2,4,4,1,0,9,7,29.0,44.5
+2,Pays-Bas,Croatie,7,11,4,4,28,24,8,10,680,400,0.0,0.0,0,0,0,5,5,5,5,4,4,0,0,3,5,22.5,39.0
+3,Brésil,Angleterre,6,4,4,4,32,30,10,8,1250,1100,0.0,0.0,0,0,0,4,5,1,5,4,4,1,1,7,5,44.5,39.0
+4,Portugal,Argentine,5,3,4,4,30,30,8,8,680,950,0.0,0.0,0,0,0,5,4,5,1,4,4,0,1,9,7,27.5,13.5
