@@ -1,4 +1,5 @@
 # World_Cup_2026_Predictions
+<<<<<<< HEAD
 # 🌍 FIFA World Cup 2026 Match Prediction – End-to-End ML Project
 
 This repository contains a complete machine learning pipeline to predict the results of the 2026 FIFA World Cup – from the group stage all the way to the final. The project uses historical match data (2018 & 2022 World Cups) to train regression and classification models, then applies them to generate score predictions for every knockout match.
@@ -43,3 +44,6 @@ After GridSearchCV, the **Random Forest** model was selected for its better MAE 
 - The model was trained on the 32 historical knockout matches.
 - For the 2026 tournament, predictions were made round by round (round of 16 → quarter‑finals → semi‑finals → final).
 - In case of a predicted draw, the winner is decided by the better FIFA ranking (standard tie‑breaker used in many sports analytics).
+=======
+# 🌍 FIFA World Cup 2026 Match Prediction – End-to-End ML Project  
+>>>>>>> 145f08440a2ac2d119d8a06805ca7999c6918142
